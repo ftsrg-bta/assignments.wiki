@@ -1,7 +1,7 @@
 = 2025 Assignments
 
 .You can choose from the following
-[%header,cols="<,^,<,<"]
+[%header,cols="<,^,<,<",caption=]
 |===
 | Name
 | Platform
@@ -16,10 +16,12 @@
 | Cryptómon
 | Ethereum
 | `assignment-cryptomon`
+| TBD
 
 | Combinatorial Auction           
 | Ethereum
 | `assignment-auction-combinatorial`
+| TBD
 
 | Fantasy Sports League Management
 | Fabric

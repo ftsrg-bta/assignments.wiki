@@ -11,20 +11,20 @@
 | L(a)unch Codes
 | Fabric
 | https://github.com/ftsrg-bta/assignment-template-launch-codes/blob/main/chaincode-java/README.md[Specification]
-| TBD
+| https://classroom.github.com/a/ubKoZh2f[Apply for Assignment]
 
 | Cryptómon
 | Ethereum
 | https://github.com/ftsrg-bta/assignment-template-cryptomon/blob/main/specification.md[Specification]
-| TBD
+| https://classroom.github.com/a/hDBw-W4D[Apply for Assignment]
 
 | Combinatorial Auction           
 | Ethereum
 | https://github.com/ftsrg-bta/assignment-template-auction-combinatorial/blob/main/specification.md[Specification]
-| TBD
+| https://classroom.github.com/a/666QYu3U[Apply for Assignment]
 
 | Fantasy Sports League Management
 | Fabric
 | https://github.com/ftsrg-bta/assignment-template-fantasy-sports-league-management/blob/main/chaincode-java/README.md[Specification]
-| TBD
+| https://classroom.github.com/a/V_L0RJ_l[Apply for Assignment]
 |===

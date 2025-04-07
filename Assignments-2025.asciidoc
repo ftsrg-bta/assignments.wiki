@@ -33,7 +33,7 @@
 == How to Apply for the Assignments with GitHub Classroom
 
 . Form a team with one of your classmates
-** Although working in pairs is preferable, if you really want, you go solo, too
+** Although working in pairs is preferable, if you really want, you can go solo, too
 . Choose an assignment based on your preference
 ** You can look at the specifications linked in the table to get an idea about each assignment
 . Click the _Apply for Assignment_ link for the chosen assignment and follow instructions

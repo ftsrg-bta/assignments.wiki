@@ -20,7 +20,7 @@
 
 | Combinatorial Auction           
 | Ethereum
-| `assignment-auction-combinatorial`
+| https://github.com/ftsrg-bta/assignment-auction-combinatorial/blob/main/specification.md[`assignment-auction-combinatorial`]
 | TBD
 
 | Fantasy Sports League Management

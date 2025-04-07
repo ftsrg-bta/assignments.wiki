@@ -1,0 +1,28 @@
+= 2025 Assignments
+
+.You can choose from the following
+[%header,cols="<,^,<,<"]
+|===
+| Name
+| Platform
+| Specification
+| Link
+
+| L(a)unch Codes
+| Fabric
+| https://github.com/ftsrg-bta/assignment-launch-codes/blob/main/chaincode-java/README.md[`assignment-launch-codes`]
+| TBD
+
+| Cryptómon
+| Ethereum
+| `assignment-cryptomon`
+
+| Combinatorial Auction           
+| Ethereum
+| `assignment-auction-combinatorial`
+
+| Fantasy Sports League Management
+| Fabric
+| https://github.com/ftsrg-bta/assignment-fantasy-sports-league-management/blob/main/chaincode-java/README.md[`assignment-fantasy-sports-league-management`]
+| TBD
+|===

@@ -28,3 +28,16 @@
 | https://github.com/ftsrg-bta/assignment-template-fantasy-sports-league-management/blob/main/chaincode-java/README.md[Specification]
 | https://classroom.github.com/a/V_L0RJ_l[Apply for Assignment]
 |===
+
+
+== How to Apply to the Assignments with GitHub Classroom
+
+. Form a team with one of your classmates
+** Although working in pairs is preferable, if you really want, you go solo, too
+. Choose an assignment based on your preference
+** You can look at the specifications linked in the table to get an idea about each assignment
+. Click the _Apply for Assignment_ link for the chosen assignment and follow instructions
+** You will have to find your NEPTUN code when joining the GitHub Classroom – this will link your GitHub user with the Classroom
+** You will have to choose a name for your team
+** Your partner will also have to apply for the same assignment and they will have the option to join your team
+. If everything goes well, a private repository will be generated for you to work in

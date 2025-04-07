@@ -30,7 +30,7 @@
 |===
 
 
-== How to Apply to the Assignments with GitHub Classroom
+== How to Apply for the Assignments with GitHub Classroom
 
 . Form a team with one of your classmates
 ** Although working in pairs is preferable, if you really want, you go solo, too

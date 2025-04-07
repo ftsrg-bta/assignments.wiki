@@ -19,4 +19,4 @@ The Hardhat-based project should include the contract(s) and  the corresponding 
 For Fabric chaincode, we recommend using the [Visual Studio Code](https://code.visualstudio.com) environment.
 **Unit testing (using mocks) is the preferred way of testing.**
 Transaction-data-based end-to-end ‘integration tests’ should only be used to demonstrate more complex features/interactions.
-If you have trouble installing the environment, contact the HF support channel (**preferred**) or Bertalan Zoltán Péter (@bzp99) directly.
+If you have trouble installing the environment, contact the HF support channel (**preferred**) or Bertalan Zoltán Péter `<bpeter@edu.bme.hu>` directly.

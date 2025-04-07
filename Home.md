@@ -1,6 +1,6 @@
 ## General Remarks
 
-* You must choose a homework assignment from the options found in TODO
+* You must choose a homework assignment from the options found [here](Assignments-2025)
 * You are **not** required to create a complete _dApp_ (an entire distributed application 
 with a client front-end implementation) – the homework focuses on the smart contract 
 layer

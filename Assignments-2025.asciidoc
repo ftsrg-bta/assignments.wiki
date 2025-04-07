@@ -25,7 +25,7 @@
 
 | Fantasy Sports League Management
 | Fabric
-| https://github.com/ftsrg-bta/assignment-template-fantasy-sports-league-management/blob/main/chaincode-java/README.md[Specification]
+| https://github.com/ftsrg-bta/assignment-template-fantasy-sports-league-management/blob/main/chaincode-ts/README.md[Specification]
 | https://classroom.github.com/a/V_L0RJ_l[Apply for Assignment]
 |===
 

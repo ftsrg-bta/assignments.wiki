@@ -8,7 +8,3 @@ You can choose from the following:
 | Cryptómon                        | Ethereum | [`assignment-cryptomon`](TODO)                                                                                       | TBD  |
 | Combinatorial Auction            | Ethereum | [`assignment-auction-combinatorial`](TODO)                                                                           | TBD  |
 | Fantasy Sports League Management | Fabric   | [`assignment-fantasy-sports-league-management`](TODO)                                                                | TBD  |
-
-> [!NOTE]
-> You do not have to do anything with the template repository yourself.
-> It is only there to help you in your choice.

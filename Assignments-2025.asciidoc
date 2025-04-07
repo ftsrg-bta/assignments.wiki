@@ -15,7 +15,7 @@
 
 | Cryptómon
 | Ethereum
-| `assignment-cryptomon`
+| https://github.com/ftsrg-bta/assignment-cryptomon/blob/main/specification.md[`assignment-cryptomon`]
 | TBD
 
 | Combinatorial Auction           

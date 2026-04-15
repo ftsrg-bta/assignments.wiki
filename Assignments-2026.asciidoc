@@ -1,0 +1,44 @@
+= 2026 Assignments
+
+.You can choose from the following
+[%header,cols="<,^,<,<",caption=]
+|===
+| Name
+| Platform
+| Specification
+| Link
+
+| L(a)unch Codes
+| Fabric – Java
+| https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/launch-codes.md[Specification]
+| ~~Apply for Assignment~~ (**TBD**)
+
+| Cryptómon
+| Ethereum – Solidity
+| https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/cryptomon.md[Specification]
+| ~~Apply for Assignment~~ (**TBD**)
+
+| Combinatorial Auction           
+| Ethereum – Solidity
+| https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/combinatorial-auction.md[Specification]
+| ~~Apply for Assignment~~ (**TBD**)
+
+| Fantasy Sports League Management
+| Fabric – Node.js TypeScript
+| https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/fantasy-sports-league-management.md[Specification]
+| ~~Apply for Assignment~~ (**TBD**)
+|===
+
+
+== How to Apply for the Assignments with GitHub Classroom
+
+. Form a team with one of your classmates
+** Although working in pairs is preferable, if you really want, you can go solo, too
+. Choose an assignment based on your preference
+** You can look at the specifications linked in the table to get an idea about each assignment
+. Click the _Apply for Assignment_ link for the chosen assignment and follow instructions
+** You will have to find your NEPTUN code when joining the GitHub Classroom – this will link your GitHub user with the Classroom
+** Please take extra care to choose your own NEPTUN code!
+** You will have to choose a name for your team
+** Your partner will also have to apply for the same assignment and they will have the option to join your team
+. If everything goes well, a private repository will be generated for you to work in

@@ -11,22 +11,22 @@
 | L(a)unch Codes
 | Fabric – Java
 | https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/launch-codes.md[Specification]
-| ~~Apply for Assignment~~ (**TBD**)
+| +++<del>+++Apply for Assignment+++</del>+++ (**TBD**)
 
 | Cryptómon
 | Ethereum – Solidity
 | https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/cryptomon.md[Specification]
-| ~~Apply for Assignment~~ (**TBD**)
+| +++<del>+++Apply for Assignment+++</del>+++ (**TBD**)
 
 | Combinatorial Auction           
 | Ethereum – Solidity
 | https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/combinatorial-auction.md[Specification]
-| ~~Apply for Assignment~~ (**TBD**)
+| +++<del>+++Apply for Assignment+++</del>+++ (**TBD**)
 
 | Fantasy Sports League Management
 | Fabric – Node.js TypeScript
 | https://github.com/ftsrg-bta/assignment-specs-2026-tmp/blob/main/fantasy-sports-league-management.md[Specification]
-| ~~Apply for Assignment~~ (**TBD**)
+| +++<del>+++Apply for Assignment+++</del>+++ (**TBD**)
 |===
 
 
